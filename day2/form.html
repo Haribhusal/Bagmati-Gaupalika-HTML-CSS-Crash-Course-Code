@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form</title>
+</head>
+
+<body>
+
+  <h1>Form</h1>
+
+  <form>
+    <label for="full_name">Full Name</label>
+    <input type="text" placeholder="Enter your full name">
+    <br />
+
+    <label for="email">Email</label>
+    <input type="email" placeholder="Enter your email" required />
+    <!-- here, required is client side default form validation -->
+
+    <br />
+    Select your gender
+    <input type="radio" id="mchoose" name="genderChoose"> <label for="mchoose">Male</label>
+    <input type="radio" id="fchoose" name="genderChoose"> <label for="fchoose">Female</label>
+    <input type="radio" id="ochoose" name="genderChoose"> <label for="ochoose">Others</label>
+
+    <br />
+
+    <label for="pwd">Password</label>
+    <input type="password" placeholder="Enter your password">
+
+    <br />
+
+    <label for="">Choose your country</label>
+    <select name="" id="">
+      <option value="np">Nepal</option>
+      <option value="in">India</option>
+      <option value="jp">Japan</option>
+      <option value="usa">USA</option>
+    </select>
+
+    <br />
+
+    <label for="dob">Date of Birth</label>
+    <input type="date">
+
+    <hr />
+
+    <button type="submit">Submit</button>
+
+  </form>
+
+</body>
+
+</html>
