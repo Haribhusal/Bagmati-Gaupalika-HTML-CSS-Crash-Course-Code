@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    /* Internal CSS */
+    h1 {
+      font-size: 100px;
+    }
+
+    h1.small {
+      /* here, h1.small is a selector which has "small" class */
+      font-size: 50px;
+      /* Styles */
+    }
+
+    .box {
+      height: 200px;
+      width: 500px;
+      /* display: inline-block; */
+      /* width: 40%; */
+      /* background: linear-gradient(to right, red, blue); */
+      /* background-color: #a12e2e; */
+      /* background-color: rgb(0-255, 0-255, 0-255); */
+      /* background-color: rgba(255, 200, 100, 80%); */
+      /* background: url('https://picsum.photos/id/5/200/200') repeat; */
+      /* background-image: url('https://picsum.photos/id/5/200/200'); */
+      /* background-position: center;
+      background-size: cover; */
+      background: url('https://picsum.photos/id/5/200/200') repeat center;
+      /* CSS Shorthand rule */
+      /* a1 => Red, 2e => Green, 2e => Blue  */
+      /* RGB */
+      /* binary: 1 and 0 */
+      /* decimal: 0-9 */
+      /* Hexadecimal: 0-9 and a-f: 16 possible values */
+      /* 0-9 a-f */
+
+    }
+
+    .box .overlay {
+      background-color: rgba(255, 0, 0, 0.4);
+      height: 100%;
+      width: 100%;
+    }
+
+
+    .box img {
+      width: 50%;
+      /* by defaul image is inline element as it takes it's original image width */
+    }
+  </style>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <!-- <h1 style="color: red; text-decoration: underline;">Hello, Namaste!</h1>
+  <h1 style="color: blue; background-color: yellow;">Hello, Namaste!</h1>
+  Inline CSS -->
+  <!-- <h1 class="small">Hello, Namaste!</h1> -->
+
+  <div class="box">
+    <div class="overlay"></div>
+    <!-- <img src="https://picsum.photos/id/5/200/200" alt=""> -->
+  </div>
+
+
+</body>
+
+</html>
