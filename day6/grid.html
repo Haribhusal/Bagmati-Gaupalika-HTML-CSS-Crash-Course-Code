@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+    }
+
+    a {
+      text-decoration: none;
+      color: #333;
+    }
+
+    button {
+      padding: 7px 15px;
+      border-radius: 6px;
+      background-color: blue;
+      color: white;
+      border: none;
+    }
+
+    img {
+      max-width: 100%;
+    }
+
+    .news_parent {
+      padding: 30px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      background-color: yellow;
+    }
+
+    .news_parent a {
+      display: block;
+      background-color: white;
+      padding: 30px;
+      border-radius: 20px;
+      transition: 0.3s ease all;
+    }
+
+    .news_parent a:hover {
+      /* transform: translateY(-8px); */
+      transform: scale(1.07);
+      box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    .news_parent a:hover h3 {
+      color: blue;
+    }
+
+
+    .news_parent article p {
+      margin-bottom: 15px;
+    }
+
+
+    header {
+      padding: 10px 30px;
+      color: white;
+      background-color: red;
+    }
+
+    @media screen and (max-width: 992px) {
+      .news_parent {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media screen and (max-width: 768px) {
+
+      /* here 768 is a breakpoint */
+      .news_parent {
+        grid-template-columns: 1fr;
+      }
+
+      header {
+        background-color: blue;
+      }
+
+    }
+
+
+
+
+    /* We call above @media syntax : Media Queries */
+
+    /* RWD - Responsive Web Design */
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h3>Today's News</h3>
+  </header>
+
+  <div class="news_parent">
+    <a href="#">
+      <article>
+        <img src="https://www.onlinekhabar.com/wp-content/uploads/2026/12/image-2026-12-21T195447.477.png"
+          alt="a census data on...">
+        <h3>
+          मल अभाव र सुरुवाती खडेरी छिचोल्दै धान उत्पादन हालसम्मकै उच्च
+        </h3>
+        <p>
+          ६ पुस, काठमाडौं । रोपाइँका बेला रासायनिक मल हाहाकार, सुरुवाती खडेरी र भित्र्याउने बेलाका प्रतिकूल मौसमजस्ता
+          चुनौती
+          छिचोल्दै चालु आर्थिक वर्ष २०८३/८४ मा मुलुकमा हालसम्मकै उच्च परिमाणमा धान उत्पादन भएको छ ।
+        </p>
+        <button>Read More</button>
+      </article>
+    </a>
+    <a href="#">
+      <article>
+        <img src="https://www.onlinekhabar.com/wp-content/uploads/2026/12/image-2026-12-21T195447.477.png"
+          alt="a census data on...">
+        <h3>
+          मल अभाव र सुरुवाती खडेरी छिचोल्दै धान उत्पादन हालसम्मकै उच्च
+        </h3>
+        <p>
+          ६ पुस, काठमाडौं । रोपाइँका बेला रासायनिक मल हाहाकार, सुरुवाती खडेरी र भित्र्याउने बेलाका प्रतिकूल मौसमजस्ता
+          चुनौती
+          छिचोल्दै चालु आर्थिक वर्ष २०८३/८४ मा मुलुकमा हालसम्मकै उच्च परिमाणमा धान उत्पादन भएको छ ।
+        </p>
+        <button>Read More</button>
+      </article>
+    </a>
+    <a href="#">
+      <article>
+        <img src="https://www.onlinekhabar.com/wp-content/uploads/2026/12/image-2026-12-21T195447.477.png"
+          alt="a census data on...">
+        <h3>
+          मल अभाव र सुरुवाती खडेरी छिचोल्दै धान उत्पादन हालसम्मकै उच्च
+        </h3>
+        <p>
+          ६ पुस, काठमाडौं । रोपाइँका बेला रासायनिक मल हाहाकार, सुरुवाती खडेरी र भित्र्याउने बेलाका प्रतिकूल मौसमजस्ता
+          चुनौती
+          छिचोल्दै चालु आर्थिक वर्ष २०८३/८४ मा मुलुकमा हालसम्मकै उच्च परिमाणमा धान उत्पादन भएको छ ।
+        </p>
+        <button>Read More</button>
+      </article>
+    </a>
+    <a href="#">
+      <article>
+        <img src="https://www.onlinekhabar.com/wp-content/uploads/2026/12/image-2026-12-21T195447.477.png"
+          alt="a census data on...">
+        <h3>
+          मल अभाव र सुरुवाती खडेरी छिचोल्दै धान उत्पादन हालसम्मकै उच्च
+        </h3>
+        <p>
+          ६ पुस, काठमाडौं । रोपाइँका बेला रासायनिक मल हाहाकार, सुरुवाती खडेरी र भित्र्याउने बेलाका प्रतिकूल मौसमजस्ता
+          चुनौती
+          छिचोल्दै चालु आर्थिक वर्ष २०८३/८४ मा मुलुकमा हालसम्मकै उच्च परिमाणमा धान उत्पादन भएको छ ।
+        </p>
+        <button>Read More</button>
+      </article>
+    </a>
+    <a href="#">
+      <article>
+        <img src="https://www.onlinekhabar.com/wp-content/uploads/2026/12/image-2026-12-21T195447.477.png"
+          alt="a census data on...">
+        <h3>
+          मल अभाव र सुरुवाती खडेरी छिचोल्दै धान उत्पादन हालसम्मकै उच्च
+        </h3>
+        <p>
+          ६ पुस, काठमाडौं । रोपाइँका बेला रासायनिक मल हाहाकार, सुरुवाती खडेरी र भित्र्याउने बेलाका प्रतिकूल मौसमजस्ता
+          चुनौती
+          छिचोल्दै चालु आर्थिक वर्ष २०८३/८४ मा मुलुकमा हालसम्मकै उच्च परिमाणमा धान उत्पादन भएको छ ।
+        </p>
+        <button>Read More</button>
+      </article>
+    </a>
+    <a href="#">
+      <article>
+        <img src="https://www.onlinekhabar.com/wp-content/uploads/2026/12/image-2026-12-21T195447.477.png"
+          alt="a census data on...">
+        <h3>
+          मल अभाव र सुरुवाती खडेरी छिचोल्दै धान उत्पादन हालसम्मकै उच्च
+        </h3>
+        <p>
+          ६ पुस, काठमाडौं । रोपाइँका बेला रासायनिक मल हाहाकार, सुरुवाती खडेरी र भित्र्याउने बेलाका प्रतिकूल मौसमजस्ता
+          चुनौती
+          छिचोल्दै चालु आर्थिक वर्ष २०८३/८४ मा मुलुकमा हालसम्मकै उच्च परिमाणमा धान उत्पादन भएको छ ।
+        </p>
+        <button>Read More</button>
+      </article>
+    </a>
+    <a href="#">
+      <article>
+        <img src="https://www.onlinekhabar.com/wp-content/uploads/2026/12/image-2026-12-21T195447.477.png"
+          alt="a census data on...">
+        <h3>
+          मल अभाव र सुरुवाती खडेरी छिचोल्दै धान उत्पादन हालसम्मकै उच्च
+        </h3>
+        <p>
+          ६ पुस, काठमाडौं । रोपाइँका बेला रासायनिक मल हाहाकार, सुरुवाती खडेरी र भित्र्याउने बेलाका प्रतिकूल मौसमजस्ता
+          चुनौती
+          छिचोल्दै चालु आर्थिक वर्ष २०८३/८४ मा मुलुकमा हालसम्मकै उच्च परिमाणमा धान उत्पादन भएको छ ।
+        </p>
+        <button>Read More</button>
+      </article>
+    </a>
+    <a href="#">
+      <article>
+        <img src="https://www.onlinekhabar.com/wp-content/uploads/2026/12/image-2026-12-21T195447.477.png"
+          alt="a census data on...">
+        <h3>
+          मल अभाव र सुरुवाती खडेरी छिचोल्दै धान उत्पादन हालसम्मकै उच्च
+        </h3>
+        <p>
+          ६ पुस, काठमाडौं । रोपाइँका बेला रासायनिक मल हाहाकार, सुरुवाती खडेरी र भित्र्याउने बेलाका प्रतिकूल मौसमजस्ता
+          चुनौती
+          छिचोल्दै चालु आर्थिक वर्ष २०८३/८४ मा मुलुकमा हालसम्मकै उच्च परिमाणमा धान उत्पादन भएको छ ।
+        </p>
+        <button>Read More</button>
+      </article>
+    </a>
+    <a href="#">
+      <article>
+        <img src="https://www.onlinekhabar.com/wp-content/uploads/2026/12/image-2026-12-21T195447.477.png"
+          alt="a census data on...">
+        <h3>
+          मल अभाव र सुरुवाती खडेरी छिचोल्दै धान उत्पादन हालसम्मकै उच्च
+        </h3>
+        <p>
+          ६ पुस, काठमाडौं । रोपाइँका बेला रासायनिक मल हाहाकार, सुरुवाती खडेरी र भित्र्याउने बेलाका प्रतिकूल मौसमजस्ता
+          चुनौती
+          छिचोल्दै चालु आर्थिक वर्ष २०८३/८४ मा मुलुकमा हालसम्मकै उच्च परिमाणमा धान उत्पादन भएको छ ।
+        </p>
+        <button>Read More</button>
+      </article>
+    </a>
+  </div>
+
+</body>
+
+</html>

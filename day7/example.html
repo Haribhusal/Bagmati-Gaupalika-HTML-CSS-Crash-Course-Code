@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Example - Chat bot</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+</head>
+
+<body>
+
+  <h2 class="animate__animated animate__hinge">Namaste Nepal!</h2>
+
+  <div id="typewriter"></div>
+
+  <script src="https://unpkg.com/typewriter-effect@2.3.1/dist/core.js"></script>
+
+  <script type='text/javascript'>
+    const typewriter = new Typewriter('#typewriter', {
+      loop: true
+    });
+
+    typewriter.typeString('<strong>Human: </strong>')
+      .typeString('Hello how are you?')
+      .pauseFor(2500)
+      .typeString('<br/>')
+      .typeString('<strong>Bot: </strong>')
+      .typeString('I am fine thanks, how are you?')
+      .pauseFor(2500)
+      .typeString('<br/>')
+      .typeString('<strong>Human: </strong> ')
+      .typeString('I am great!')
+      .pauseFor(2500)
+      .start();
+  </script>
+
+</body>
+
+</html>

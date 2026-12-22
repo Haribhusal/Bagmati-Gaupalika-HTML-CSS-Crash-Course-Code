@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .box {
+      height: 100px;
+      width: 100px;
+      /* background-color: whitesmoke; */
+      border-radius: 100px;
+      border: 5px solid red;
+      /* transition: 0.5s ease all; */
+      /* border-top-color: whitesmoke; */
+      /* border-right-color: whitesmoke; */
+      /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+    }
+
+    /* https://animate.style/ */
+    /* https://safi.me.uk/typewriterjs/ */
+    /* https://www.joshwcomeau.com/css/transforms/ */
+    /* https://roadmap.sh/frontend */
+
+    /* @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    } */
+
+    .box:hover {
+      /* animation: spin 1s ease-out infinite both; */
+      /* transform: translateX(100px); */
+      /* transform: skewX(-20deg); */
+      /* transform: scaleX(-1); */
+      /* transform: scale(5); */
+      /* transform: rotate(180deg); */
+
+    }
+  </style>
+  <link rel="stylesheet" href="./text-animation.css">
+
+</head>
+
+<body>
+
+  <div id="app"></div>
+
+  <div class="fx-pop" role="img" aria-label="POP!">
+    <b aria-hidden="true" style="--i:0">H</b>
+    <b aria-hidden="true" style="--i:1">E</b>
+    <b aria-hidden="true" style="--i:2">L</b>
+    <b aria-hidden="true" style="--i:3">L</b>
+    <b aria-hidden="true" style="--i:3">O</b>
+  </div>
+
+
+  <p>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae aspernatur deserunt possimus necessitatibus
+    veritatis. Deleniti perferendis aliquam sint, cumque quisquam reiciendis. Tempora iusto distinctio facere tempore,
+    cupiditate adipisci numquam expedita.
+  </p>
+  <div class="box"></div>
+  <p>
+    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Corporis ipsam eum asperiores at distinctio odio
+    blanditiis vero perferendis accusamus modi, nemo veniam, iste aliquid. Odit nulla temporibus dicta corporis debitis!
+  </p>
+
+  <script src="https://unpkg.com/typewriter-effect@2.3.1/dist/core.js"></script>
+
+  <script>
+
+    var app = document.getElementById('app');
+
+    var typewriter = new Typewriter(app, {
+      loop: true,
+    });
+
+    typewriter.typeString('Welcome to my website')
+      .pauseFor(2500)
+      .deleteAll()
+      .typeString('Strings can be removed')
+      .pauseFor(2500)
+      .deleteChars(7)
+      .typeString('<strong>altered!</strong>')
+      .pauseFor(2500)
+      .start();
+
+
+  </script>
+
+
+</body>
+
+</html>
