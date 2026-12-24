@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+    .images img {
+      border-radius: 100px;
+      position: absolute;
+      border: 5px solid white;
+      /* left: 20px; */
+    }
+
+    .images img:nth-child(1) {
+      left: 0px;
+      z-index: 10;
+    }
+
+    .images img:nth-child(2) {
+      left: 50px;
+      z-index: 9;
+    }
+
+    .images img:nth-child(3) {
+      left: 100px;
+      z-index: 8;
+
+    }
+
+    .images img:nth-child(4) {
+      left: 150px;
+      z-index: 7;
+
+    }
+
+    .images img:nth-child(5) {
+      left: 200px;
+      z-index: 6;
+
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="images">
+    <img src="http://picsum.photos/id/12/100/100" alt="">
+    <img src="http://picsum.photos/id/13/100/100" alt="">
+    <img src="http://picsum.photos/id/14/100/100" alt="">
+    <img src="http://picsum.photos/id/15/100/100" alt="">
+    <img src="http://picsum.photos/id/16/100/100" alt="">
+  </div>
+
+</body>
+
+</html>
